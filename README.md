@@ -1,11 +1,3 @@
-<p align="center">
-  <img src="logo.png" alt="Tiago Silva logo" width="320" />
-  <br />
-  <!-- repo-tagline:start -->
-  <strong>👋 Shipping software for 20+ years and exploring AI 🤖</strong>
-  <!-- repo-tagline:end -->
-</p>
-
 My first computer adventures were on a [Sinclair ZX Spectrum 48K](https://www.youtube.com/watch?v=V0EfycbDhiw). More than **60 shipped projects** later, I still like figuring out how things work.
 
 I’ve built software at [Microsoft](https://cv.tsilva.eu/#-microsoft), co-founded [Hive Solutions](https://cv.tsilva.eu/#-hive-solutions) and led development at [Tynker](https://cv.tsilva.eu/#-tynker). Our coding tools reached **100 million students across 150,000+ schools** before [BYJU’S acquired Tynker](https://techcrunch.com/2021/09/16/byjus-acquires-coding-platform-tynker-for-200-million-in-us-expansion-push/).
