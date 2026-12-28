@@ -1,16 +1,8 @@
-# CLAUDE.md
+# GitHub profile
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+GitHub displays this repository’s `README.md` on [my personal profile](https://github.com/tsilva). These rules override the defaults in `private-skills_optimize-readme`.
 
-## Repository Purpose
-
-This is a GitHub profile README repository (github.com/tsilva/tsilva). The README.md displayed here appears on the owner's GitHub profile page.
-
-## Guidelines
-
-- Use `private-skills_optimize-readme` for README changes and its review mode for existing edits. The following profile rules override the skill's defaults, including during full rewrites.
-- Keep the README logo-free. Open with the centered 👋 … 🤖 tagline and its existing markers. Do not add a profile logo even if a logo file exists in the repository.
-- Preserve every emoji in the tagline and bio, including repeated emojis. Keep each one with the text it illustrates. Before finishing, compare the edited README with the original to verify that no emoji was dropped or replaced and no profile logo was added.
-- Keep README.md up to date with any significant changes to the owner's profile, projects, or professional information
-- Maintain the existing badge style (shields.io for-the-badge format) when adding new links
-- Preserve the conversational, personal tone of the content
+- Treat the README as a personal biography. Exclude it from bulk optimization, standardization, debloating, branding and tagline migrations. Only change it when the owner explicitly requests a GitHub profile edit.
+- Use `private-skills_optimize-readme` for the requested change and its read-only review mode for existing edits. Preserve all unrelated wording, formatting, links and emojis, including repeated emojis and their placement.
+- Keep the conversational tone and the existing Shields.io `for-the-badge` style. Keep the profile logo-free even if a logo file exists. Leave the headline and its alignment alone unless explicitly asked to change them. No tagline markers are required.
+- Before finishing, compare the README with its pre-edit version. Verify that only requested changes appear, all unrelated emojis remain in context and no logo was added.
